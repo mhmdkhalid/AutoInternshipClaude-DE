@@ -1,5 +1,8 @@
 # Batch runs: one subagent per posting
 
+> **German version:** the Fill all, Submit and auto modes below are switched off. Every submission needs the user's yes for that one application, as `submitting.md` says; where this file says to submit, tick agreements or skip the checkpoint, follow `submitting.md` instead.
+
+
 Read this when the user asks to work through jobs.txt or gives several links.
 
 Use the subagent tool (Task or Agent, type `general-purpose`). Without one, follow "Without subagents" at the end.

@@ -1,5 +1,8 @@
 # Filling the application
 
+> **German version:** never tick consent boxes, sign, or click Submit here. That happens only in Confirm & submit mode, after the user's yes for that application (`submitting.md`).
+
+
 Read this before filling a form, the first time in a session. Filling subagents in a batch read only this file (and submitting.md), so everything they need is here.
 
 ## Browsers, file uploads and sign-ins

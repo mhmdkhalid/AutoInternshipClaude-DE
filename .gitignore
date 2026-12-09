@@ -28,3 +28,13 @@ _old/
 # (profile.json from AutoInternship 1.1; applyfile-profile.json from when it was called Applyfile)
 profile.json
 applyfile-profile.json
+
+# German finder output and caches
+out/
+de/__pycache__/
+de/de_sources/__pycache__/
+
+# Personal setup: dates, trackers, CV paths
+de/config_de.local.json
+de/local_de.json
+internship-application/local.md

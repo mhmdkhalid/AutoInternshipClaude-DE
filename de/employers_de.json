@@ -1,0 +1,368 @@
+{
+ "_note": "Company career portals read directly. Add one per line: platform is one of workday, successfactors, smartrecruiters, eightfold, avature, beesite, personio, greenhouse, lever, ashby, recruitee, workable, softgarden, dvinci. Big employers without a readable portal (BMW, Audi's own site, Porsche AG, Elektrobit, Siemens Healthineers (its Workday board is US-only), MAHLE, Wuerth Elektronik, Diehl, SEG Automotive, IAV, Bertrandt, EDAG) are found through the Arbeitsagentur, XING, StepStone and Indeed instead.",
+ "employers": [
+  {
+   "company": "Mercedes-Benz",
+   "platform": "beesite",
+   "api": "https://jobs.api.mercedes-benz.com"
+  },
+  {
+   "company": "Volkswagen Group (VW, CARIAD, Audi, MAN, Porsche Holding ...)",
+   "platform": "successfactors",
+   "url": "https://jobs.volkswagen-group.com",
+   "locale": "de_DE"
+  },
+  {
+   "company": "ZF",
+   "platform": "successfactors",
+   "url": "https://jobs.zf.com"
+  },
+  {
+   "company": "Schaeffler",
+   "platform": "successfactors",
+   "url": "https://jobs.schaeffler.com"
+  },
+  {
+   "company": "AVL",
+   "platform": "successfactors",
+   "url": "https://jobs.avl.com"
+  },
+  {
+   "company": "Festo",
+   "platform": "successfactors",
+   "url": "https://jobs.festo.com"
+  },
+  {
+   "company": "Infineon",
+   "platform": "eightfold",
+   "host": "jobs.infineon.com",
+   "domain": "infineon.com"
+  },
+  {
+   "company": "Siemens",
+   "platform": "avature",
+   "url": "https://jobs.siemens.com/de_DE/externaljobs",
+   "max_pages": 1,
+   "terms": [
+    "Praktikum",
+    "Praktikum Software",
+    "Praktikum Test",
+    "Praktikum Simulation",
+    "Praktikum Automatisierung",
+    "Praktikum KI",
+    "Praktikum Embedded",
+    "Praktikum Data",
+    "Praktikum Python",
+    "Praktikum C++",
+    "Werkstudent",
+    "Werkstudent Software",
+    "Werkstudent Test",
+    "Werkstudent Simulation",
+    "Werkstudent Automatisierung",
+    "Werkstudent KI",
+    "Werkstudent Embedded",
+    "Werkstudent Data",
+    "Werkstudent Python",
+    "Werkstudent C++",
+    "Internship",
+    "Internship Software",
+    "Internship Test",
+    "Internship Simulation",
+    "Internship Automatisierung",
+    "Internship KI",
+    "Internship Embedded",
+    "Internship Data",
+    "Internship Python",
+    "Internship C++",
+    "Working Student",
+    "Working Student Software",
+    "Working Student Test",
+    "Working Student Simulation",
+    "Working Student Automatisierung",
+    "Working Student KI",
+    "Working Student Embedded",
+    "Working Student Data",
+    "Working Student Python",
+    "Working Student C++"
+   ],
+   "_note": "Siemens' search answers only its first six hits and ignores paging, so it is searched with many narrow terms"
+  },
+  {
+   "company": "Bosch",
+   "platform": "smartrecruiters",
+   "slug": "BoschGroup"
+  },
+  {
+   "company": "Continental",
+   "platform": "smartrecruiters",
+   "slug": "Continental"
+  },
+  {
+   "company": "AUMOVIO",
+   "platform": "smartrecruiters",
+   "slug": "AUMOVIO"
+  },
+  {
+   "company": "ALTEN",
+   "platform": "smartrecruiters",
+   "slug": "ALTEN"
+  },
+  {
+   "company": "Valeo",
+   "platform": "workday",
+   "host": "valeo.wd3.myworkdayjobs.com",
+   "tenant": "valeo",
+   "site": "valeo_jobs"
+  },
+  {
+   "company": "Airbus",
+   "platform": "workday",
+   "host": "ag.wd3.myworkdayjobs.com",
+   "tenant": "ag",
+   "site": "Airbus"
+  },
+  {
+   "company": "NXP Semiconductors",
+   "platform": "workday",
+   "host": "nxp.wd3.myworkdayjobs.com",
+   "tenant": "nxp",
+   "site": "careers"
+  },
+  {
+   "company": "Magna",
+   "platform": "workday",
+   "host": "magna.wd3.myworkdayjobs.com",
+   "tenant": "magna",
+   "site": "Magna"
+  },
+  {
+   "company": "Intel",
+   "platform": "workday",
+   "host": "intel.wd1.myworkdayjobs.com",
+   "tenant": "intel",
+   "site": "External"
+  },
+  {
+   "company": "NVIDIA",
+   "platform": "workday",
+   "host": "nvidia.wd5.myworkdayjobs.com",
+   "tenant": "nvidia",
+   "site": "NVIDIAExternalCareerSite"
+  },
+  {
+   "company": "Agile Robots SE",
+   "platform": "workable",
+   "slug": "agile-robots"
+  },
+  {
+   "company": "Celonis",
+   "platform": "greenhouse",
+   "slug": "celonis"
+  },
+  {
+   "company": "Isar Aerospace",
+   "platform": "greenhouse",
+   "slug": "isaraerospace"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "platform": "greenhouse",
+   "slug": "samsungsemiconductor"
+  },
+  {
+   "company": "Munich Electrification",
+   "platform": "ashby",
+   "slug": "munich-electrification"
+  },
+  {
+   "company": "HAT.tec",
+   "platform": "personio",
+   "slug": "hattec"
+  },
+  {
+   "company": "Hive Robotics",
+   "platform": "personio",
+   "slug": "hive-robotics"
+  },
+  {
+   "company": "Isarsoft",
+   "platform": "personio",
+   "slug": "isarsoft"
+  },
+  {
+   "company": "MESSRING",
+   "platform": "personio",
+   "slug": "messring"
+  },
+  {
+   "company": "XITASO",
+   "platform": "personio",
+   "slug": "xitaso"
+  },
+  {
+   "company": "Simovative",
+   "platform": "personio",
+   "slug": "simovative"
+  },
+  {
+   "company": "Aqarios",
+   "platform": "personio",
+   "slug": "aqarios"
+  },
+  {
+   "company": "CipSoft",
+   "platform": "recruitee",
+   "slug": "cipsoft"
+  },
+  {
+   "company": "arculus",
+   "platform": "personio",
+   "slug": "arculus"
+  },
+  {
+   "company": "CarByte",
+   "platform": "personio",
+   "slug": "carbyte"
+  },
+  {
+   "company": "Ideenion Automobil AG",
+   "platform": "recruitee",
+   "slug": "ideenionautomobilag"
+  },
+  {
+   "company": "Brainlab",
+   "platform": "smartrecruiters",
+   "slug": "brainlab"
+  },
+  {
+   "company": "Helsing",
+   "platform": "greenhouse",
+   "slug": "helsing"
+  },
+  {
+   "company": "Capmo",
+   "platform": "personio",
+   "slug": "capmo"
+  },
+  {
+   "company": "appliedAI Initiative",
+   "platform": "personio",
+   "slug": "appliedai"
+  },
+  {
+   "company": "ProGlove",
+   "platform": "personio",
+   "slug": "proglove"
+  },
+  {
+   "company": "Marvel Fusion",
+   "platform": "greenhouse",
+   "slug": "marvelfusion"
+  },
+  {
+   "company": "Orbem",
+   "platform": "ashby",
+   "slug": "orbem"
+  },
+  {
+   "company": "RobCo",
+   "platform": "ashby",
+   "slug": "robco"
+  },
+  {
+   "company": "Auterion",
+   "platform": "greenhouse",
+   "slug": "auterion"
+  },
+  {
+   "company": "OroraTech",
+   "platform": "personio",
+   "slug": "ororatech"
+  },
+  {
+   "company": "Celus",
+   "platform": "personio",
+   "slug": "celus"
+  },
+  {
+   "company": "TWAICE",
+   "platform": "personio",
+   "slug": "twaice"
+  },
+  {
+   "company": "KONUX",
+   "platform": "greenhouse",
+   "slug": "konux"
+  },
+  {
+   "company": "NavVis",
+   "platform": "greenhouse",
+   "slug": "navvis"
+  },
+  {
+   "company": "KINEXON",
+   "platform": "greenhouse",
+   "slug": "kinexon"
+  },
+  {
+   "company": "Blickfeld",
+   "platform": "personio",
+   "slug": "blickfeld"
+  },
+  {
+   "company": "Magazino",
+   "platform": "personio",
+   "slug": "magazino"
+  },
+  {
+   "company": "Franka Robotics",
+   "platform": "personio",
+   "slug": "franka-robotics"
+  },
+  {
+   "company": "Luminovo",
+   "platform": "ashby",
+   "slug": "luminovo"
+  },
+  {
+   "company": "Proxima Fusion",
+   "platform": "ashby",
+   "slug": "proxima-fusion"
+  },
+  {
+   "company": "The Exploration Company",
+   "platform": "ashby",
+   "slug": "the-exploration-company"
+  },
+  {
+   "company": "sewts",
+   "platform": "personio",
+   "slug": "sewts"
+  },
+  {
+   "company": "MicroNova",
+   "platform": "personio",
+   "slug": "micronova"
+  },
+  {
+   "company": "QAware",
+   "platform": "personio",
+   "slug": "qaware"
+  },
+  {
+   "company": "MaibornWolff",
+   "platform": "personio",
+   "slug": "maibornwolff"
+  },
+  {
+   "company": "adorsys",
+   "platform": "personio",
+   "slug": "adorsys"
+  },
+  {
+   "company": "CodeCamp:N",
+   "platform": "personio",
+   "slug": "codecampn"
+  }
+ ]
+}

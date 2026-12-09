@@ -2,6 +2,8 @@
   <img src="autointernship/icons/icon128.png" width="88" alt="">
 </p>
 <h1 align="center">AutoInternshipClaude</h1>
+> **This copy is adapted for internships in Germany: see [README_DE.md](README_DE.md).** Submitting happens only after you confirm each application.
+
 <p align="center">Apply to internships with Claude: a tailored resume for every posting, the form filled for you, every application tracked.</p>
 
 Two Claude skills and a Chrome extension for internship applications. They find postings, tailor a one-page resume to each one, fill the form and track every application. By default you review and click submit yourself. You can also ask Claude to fill everything (consent boxes and signature included), or to submit for you. It's cheap and fast enough for 400 applications in 4 days.
